@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Campaign — Hope_Reach</title>
+    <link rel="stylesheet" href="./css/create-campaign.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+    <!-- start header  -->
+    <header>
+        <a href="./index.html" class="logo">
+            <div class="logo-icon"><i class="fa-solid fa-seedling"></i></div>
+            Hope_Reach
+        </a>
+        <h1><i class="fa-solid fa-rocket"></i> Create New Campaign</h1>
+        <button onclick="window.location.href='campaigns.html'" class="backBtn">
+            <i class="fa-solid fa-arrow-left"></i> Back
+        </button>
+    </header>
+    <!-- end header  -->
+
+    <!-- start container  -->
+    <div class="container">
+        <div class="form-header">
+            <h2>Launch Your Campaign</h2>
+            <p>Fill in the details below. Your campaign will go live after admin approval.</p>
+        </div>
+
+        <form id="campaignForm">
+            <div class="form-group">
+                <label for="campaignImage"><i class="fa-solid fa-image"></i> Campaign Image</label>
+                <input type="file" id="campaignImage" accept="image/*" required />
+                <div id="imagePreview" class="image-preview">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <p>Image preview will appear here</p>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="campaignTitle"><i class="fa-solid fa-heading"></i> Campaign Title</label>
+                <input type="text" id="campaignTitle" placeholder="Enter a catchy, descriptive title" required />
+            </div>
+
+            <div class="form-group">
+                <label for="campaignDescription"><i class="fa-solid fa-align-left"></i> Description</label>
+                <textarea id="campaignDescription"
+                    placeholder="Tell your story. What is your campaign about? Why should people support it?"
+                    required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="campaignCategory"><i class="fa-solid fa-tags"></i> Category</label>
+                <select id="campaignCategory" required>
+                    <option value="">Select a category</option>
+                    <option value="tech">Technology</option>
+                    <option value="health">Health</option>
+                    <option value="education">Education</option>
+                    <option value="environment">Environment</option>
+                    <option value="art">Art & Creative</option>
+                    <option value="social">Social</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="campaignGoal"><i class="fa-solid fa-dollar-sign"></i> Funding Goal (USD)</label>
+                <input type="number" id="campaignGoal" placeholder="e.g. 5000" min="100" required />
+            </div>
+
+            <div class="form-group">
+                <label for="campaignDeadline"><i class="fa-regular fa-calendar"></i> Campaign Deadline</label>
+                <input type="date" id="campaignDeadline" required />
+            </div>
+
+            <button type="submit" class="btn">
+                <i class="fa-solid fa-paper-plane"></i> Submit Campaign
+            </button>
+            <p class="note"><i class="fa-solid fa-circle-info"></i> Your campaign will be reviewed by our team before
+                going live.</p>
+        </form>
+    </div>
+    <!-- end container  -->
+
+
+    <footer><strong>Hope_Reach</strong> &mdash; Copyright &copy; 2025</footer>
+
+    <script src="./js/create-campaign.js"></script>
+</body>
+
+
+
+</html>

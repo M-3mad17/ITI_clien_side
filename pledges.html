@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Donate — Hope_Reach</title>
+    <link rel="stylesheet" href="./css/pledges.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <div class="payment-container">
+
+            <div class="payment-header">
+                <a href="campaigns.html" class="back-link">
+                    <i class="fa-solid fa-arrow-left"></i> Back to Campaigns
+                </a>
+                <div class="logo">
+                    <div class="logo-icon"><i class="fa-solid fa-seedling"></i></div>
+                    Hope_Reach
+                </div>
+            </div>
+
+            <div class="campaign-info" id="campaignInfo">
+                <p><i class="fa-solid fa-spinner fa-spin"></i> Loading campaign...</p>
+            </div>
+
+            <h2><i class="fa-solid fa-heart"></i> Complete Your Donation</h2>
+
+            <form class="payment-form" id="paymentForm">
+
+                <div class="form-group">
+                    <label>Quick Amount</label>
+                    <div class="amount-buttons">
+                        <button type="button" class="amount-btn" data-amount="10">$10</button>
+                        <button type="button" class="amount-btn" data-amount="25">$25</button>
+                        <button type="button" class="amount-btn" data-amount="50">$50</button>
+                        <button type="button" class="amount-btn" data-amount="100">$100</button>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="amount"><i class="fa-solid fa-dollar-sign"></i> Custom Amount (USD)</label>
+                    <input type="number" id="amount" min="1" placeholder="Enter amount" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="name"><i class="fa-solid fa-user"></i> Cardholder Name</label>
+                    <input type="text" id="name" placeholder="Name on card" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="cardNumber"><i class="fa-solid fa-credit-card"></i> Card Number</label>
+                    <input type="text" id="cardNumber" maxlength="16" placeholder="1234 5678 9012 3456" required />
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="expiry"><i class="fa-regular fa-calendar"></i> Expiry Date</label>
+                        <input type="month" id="expiry" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="cvv"><i class="fa-solid fa-shield"></i> CVV</label>
+                        <input type="text" id="cvv" maxlength="3" placeholder="123" required />
+                    </div>
+                </div>
+
+                <button type="submit" class="pay-btn">
+                    <i class="fa-solid fa-lock"></i> Donate Securely
+                </button>
+
+                <p class="secure-note">
+                    <i class="fa-solid fa-shield-halved"></i> Mock payment — no real charges will be made.
+                </p>
+            </form>
+        </div>
+    </div>
+    <script src="./js/pledges.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Campaigns — HopeReach</title>
+    <link rel="stylesheet" href="./css/campaigns.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="./index.html" class="logo">
+                <div class="logo-icon"><i class="fa-solid fa-seedling"></i></div>
+                Hope_Reach
+            </a>
+            <div id="navButtons" class="nav-buttons"></div>
+        </div>
+    </nav>
+
+    <!-- GUEST MODAL -->
+    <div id="guestModal" class="modal">
+        <div class="modal-box">
+            <div class="modal-icon"><i class="fa-solid fa-lock"></i></div>
+            <h2>Login Required</h2>
+            <p>You need an account to donate or create campaigns. Join Hope_Reach today!</p>
+            <div class="modal-buttons">
+                <button onclick="window.location.href='login.html'" class="btn-modal-login">
+                    <i class="fa-solid fa-right-to-bracket"></i> Login
+                </button>
+                <button onclick="window.location.href='register.html'" class="btn-modal-register">
+                    <i class="fa-solid fa-user-plus"></i> Register
+                </button>
+                <button onclick="closeModal()" class="btn-modal-cancel">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE HERO -->
+    <div class="page-hero">
+        <div class="page-hero-inner">
+            <h1 id="pageTitle">All Campaigns</h1>
+            <p>Browse active campaigns and support the ones you believe in.</p>
+        </div>
+    </div>
+
+    <!-- FILTERS BAR -->
+    <div class="filters-bar">
+        <div class="filters-inner">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="searchInput" placeholder="Search campaigns..." />
+            </div>
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="tech">Technology</option>
+                <option value="health">Health</option>
+                <option value="education">Education</option>
+                <option value="environment">Environment</option>
+                <option value="art">Art & Creative</option>
+                <option value="social">Social</option>
+                <option value="other">Other</option>
+            </select>
+            <select id="sortFilter">
+                <option value="newest">Newest First</option>
+                <option value="goal">Highest Goal</option>
+                <option value="deadline">By Deadline</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- MAIN GRID -->
+    <main>
+        
+        <div id="campaignsList" class="campaigns-grid">
+            <p class="loading-msg"><i class="fa-solid fa-spinner fa-spin"></i> Loading campaigns...</p>
+        </div>
+    </main>
+
+    <footer>
+        <strong>Hope_Reach</strong> &mdash; Copyright &copy; 2025. All rights reserved.
+    </footer>
+
+    <script src="./js/campaigns.js"></script>
+</body>
+
+</html>

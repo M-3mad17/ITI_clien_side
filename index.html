@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hope_Reach</title>
+
+    <!-- css file  -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+</head>
+
+<body>
+
+    <!-- start  NAVBAR -->
+    <header id="navbar">
+        <div class="nav-inner">
+            <a href="#home" class="logo">
+                <div class="logo-icon"><i class="fa-solid fa-seedling"></i></div>
+                Hope_Reach
+            </a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home">Home</a></li>
+                    <li class="nav-item"><a href="#about">About</a></li>
+                    <li class="nav-item"><a href="campaigns.html">Campaigns</a></li>
+                    <li class="nav-item"><a href="#services">Services</a></li>
+                    <li class="nav-item"><a href="#testimonials">Testimonials</a></li>
+                </ul>
+            </nav>
+            <div class="btn-signup">
+                <a href="./register.html" class="signup">Sign Up</a>
+                <a href="./login.html" class="login-btn"><i class="fa-solid fa-right-to-bracket"></i> Login</a>
+            </div>
+            <button class="menu" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </header>
+    <!-- end  NAVBAR -->
+
+    <!-- nav drawer -->
+    <div class="nav-drawer" id="navDrawer">
+        <a href="#home">Home</a>
+        <a href="#about-us">About</a>
+        <a href="campaigns.html">Campaigns</a>
+        <a href="#services">Services</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="login.html" style="color:var(--amber)"><i class="fa-solid fa-right-to-bracket"></i> Login</a>
+        <a href="register.html"><i class="fa-solid fa-user-plus"></i> Sign Up</a>
+    </div>
+
+    <!-- start HERO -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-deco hero-deco-1"></div>
+            <div class="hero-deco hero-deco-2"></div>
+        </div>
+        <div class="hero-inner">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fa-solid fa-globe"></i>
+                    Connecting dreamers with backers worldwide
+                </div>
+                <h1>Your Dream,<br><span>Our Fund</span></h1>
+                <p>A place where backers and dreamers unite to make things happen. Launch your campaign today and let
+                    the community bring your vision to life.</p>
+
+                <div class="hero-buttons">
+                    <a href="campaigns.html" class="btn-explore">
+                        <i class="fa-solid fa-rocket"></i> Explore Campaigns
+                    </a>
+                    <a href="register.html" class="btn-start">Start a Campaign</a>
+                </div>
+                <!-- <div class="hero-stats">
+                    <div>
+                        <div class="hero-stat-num">500+</div>
+                        <div class="hero-stat-label">Volunteers</div>
+                    </div>
+                    <div>
+                        <div class="hero-stat-num">1,200+</div>
+                        <div class="hero-stat-label">Projects Funded</div>
+                    </div>
+                    <div>
+                        <div class="hero-stat-num">$800K+</div>
+                        <div class="hero-stat-label">Total Raised</div>
+                    </div>
+                </div> -->
+
+                <div class="hero-stats">
+                    <div>
+                        <div class="hero-stat-num stat-count" data-target="500">0</div>
+                        <div class="hero-stat-label">Volunteers</div>
+                    </div>
+                    <div>
+                        <div class="hero-stat-num stat-count" data-target="1200">0</div>
+                        <div class="hero-stat-label">Projects Funded</div>
+                    </div>
+                    <div>
+                        <div class="hero-stat-num stat-count" data-target="800">0</div>
+                        <div class="hero-stat-label">Total Raised ($K)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end HERO -->
+
+    <!-- start STATS BAR -->
+    <div class="statics" id="statics">
+        <div class="statics-grid">
+            <!-- <div class="static-item">
+                <i class="fa-solid fa-handshake-angle"></i>
+                <span class="count" data-target="500">0</span>
+                <p>Volunteers</p>
+            </div>
+            <div class="static-item">
+                <i class="fa-solid fa-list-check"></i>
+                <span class="count" data-target="1200">0</span>
+                <p>Projects</p>
+            </div>
+            <div class="static-item">
+                <i class="fa-solid fa-dollar-sign"></i>
+                <span class="count" data-target="800">$0K</span>
+                <p>Raised</p>
+            </div>
+            <div class="static-item">
+                <i class="fa-solid fa-hand-holding-dollar"></i>
+                <span class="count" data-target="1500">0</span>
+                <p>Donations</p>
+            </div> -->
+
+
+            <div class="static-item">
+                <i class="fa-solid fa-handshake-angle"></i>
+                <span class="count" data-target="500">0</span>
+                <p>Volunteers</p>
+            </div>
+            <div class="static-item">
+                <i class="fa-solid fa-bullseye"></i>
+                <span class="count" data-target="1200">0</span>
+                <p>Projects Funded</p>
+            </div>
+            <div class="static-item">
+                <i class="fa-solid fa-hand-holding-dollar"></i>
+                <span class="count" data-target="800">0</span>
+                <p>Total Raised ($K)</p>
+            </div>
+            <div class="static-item">
+                <i class="fa-solid fa-rocket"></i> <span class="count" data-target="1500">0</span>
+                <p>Active Campaigns</p>
+            </div>
+        </div>
+    </div>
+    <!-- end STATS BAR -->
+
+    <!-- start about section -->
+    <div class="about" id="about">
+        <div class="about-us-left">
+            <img src="https://i.pinimg.com/736x/e9/d1/12/e9d11209c9c9e0f6cff36037f5b67b12.jpg" alt="volunteer" />
+            <div class="about-badge">
+                <h3 class="num">10+</h3>
+                <p class="lbl">Years of Impact</p>
+
+            </div>
+
+        </div>
+        <div class="about-us-right">
+            <h6>WHO WE ARE</h6>
+            <h2>About Fundiy</h2>
+            <p>Fundiy is a community-driven crowdfunding platform where dreamers and backers come together. We believe
+                every great idea deserves a chance to become reality.</p>
+            <p>Our platform makes it easy for anyone to raise funds for projects they care about, while giving
+                supporters full transparency on where their money goes.</p>
+            <a href="campaigns.html" class="btn-donate">
+                <i class="fa-solid fa-rocket"></i> Explore Campaigns
+            </a>
+        </div>
+    </div>
+    <!-- end  about section -->
+
+
+
+    <!-- start services section -->
+    <div class="services" id="services">
+        <div class="services-header">
+            <h6> WHAT WE OFFER</h6>
+            <h2>Our Services</h2>
+            <p>Three simple ways to get involved with the Fundiy community <br>and make a real difference.</p>
+
+        </div>
+        <div class="services-content">
+            <div class="content-item">
+                <div class="icon-box"><i class="fa-solid fa-circle-dollar-to-slot"></i></div>
+                <h3>Give Donation</h3>
+                <p>Support campaigns you believe in. Every dollar counts and brings someone's dream closer to reality.
+                </p>
+            </div>
+            <div class="content-item">
+                <div class="icon-box"><i class="fa-solid fa-rocket"></i></div>
+                <h3>Launch Campaign</h3>
+                <p>Have a dream project? Create your campaign, share your story, and let the community fund your vision.
+                </p>
+            </div>
+            <div class="content-item">
+                <div class="icon-box"><i class="fa-solid fa-handshake-angle"></i></div>
+                <h3>Become a Volunteer</h3>
+                <p>Join our growing community of volunteers and make a real difference in people's lives around the
+                    world.</p>
+            </div>
+        </div>
+    </div>
+    <!-- end services section -->
+
+
+    <!-- start Cta Band -->
+    <section class="cta-band">
+        <h2>Ready to Make a Difference?</h2>
+        <p>Join thousands of dreamers and backers who are already changing the world through Fundiy.</p>
+        <div class="cta-actions">
+            <a href="register.html" class="btn-cta-primary">
+                <i class="fa-solid fa-user-plus"></i> Create Account
+            </a>
+            <a href="campaigns.html" class="btn-cta-outline">
+                Browse Campaigns
+            </a>
+        </div>
+    </section>
+    <!-- end Cta Band -->
+
+    <!-- start  TESTIMONIALS -->
+    <div class="testimonials" id="testimonials">
+        <div class="section-header">
+            <h6 class="section-label">What People Say</h6>
+            <h2>Testimonials</h2>
+            <p>Hear from our community members who have experienced the power of Fundiy.</p>
+        </div>
+
+        <div class="row">
+            <div class="col">
+                <img src="img/me.jpg" alt="omda">
+                <h3>Mohamed Emad</h3>
+                <div class="stars">★★★★★</div>
+                <p>"Fundiy helped me raise funds for my tech startup in just 2 weeks. Amazing community!"</p>
+
+            </div>
+            <div class="col">
+                <img src="img/hasseb.png" alt="omda">
+                <h3>Hasseb Mohamed</h3>
+                <div class="stars">★★★★☆</div>
+                <p>"I donated to 3 campaigns and all of them succeeded. This platform is truly trustworthy!"</p>
+
+            </div>
+            <div class="col">
+                <img src="img/sanad.jpg" alt="omda">
+                <h3>Mohamed Sanad</h3>
+                <div class="stars">★★★★★</div>
+                <p>"The community here is so supportive and genuine. My campaign got funded 150%!"</p>
+
+            </div>
+            <div class="col">
+                <img src="img/hema_awad.png" alt="omda">
+                <h3>Hema Awad</h3>
+                <div class="stars">★★★☆☆</div>
+                <p>"Best crowdfunding platform I've used. Simple, transparent and very effective."</p>
+
+            </div>
+        </div>
+
+    </div>
+    <!-- end  TESTIMONIALS -->
+
+
+    <!-- start footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-item1">
+                <a href="#home" class="logo">
+                    <div class="logo-icon"><i class="fa-solid fa-seedling"></i></div>
+                    Fundiy
+                </a>
+                <p>A community-driven crowdfunding platform connecting dreamers with backers worldwide. Making every
+                    dream possible.</p>
+                <div class="social-media">
+                    <a href=""><i class="fa-brands fa-facebook"></i></a>
+                    <a href=""> <i class="fa-brands fa-twitter"></i></a>
+                    <a href=""> <i class="fa-brands fa-instagram"></i></a>
+                    <a href=""> <i class="fa-brands fa-linkedin"></i></a>
+                </div>
+
+
+            </div>
+
+            <div class="footer-item2">
+                <h2>Explore</h2>
+                <h4><a href="#about-us">About Us</a></h4>
+                <h4><a href="campaigns.html">Campaigns</a></h4>
+                <h4><a href="#">Blog</a></h4>
+                <h4><a href="#">Privacy & Policy</a></h4>
+            </div>
+            <div class="footer-item3">
+                <h2>Support</h2>
+                <h4><a href="campaigns.html">Give Donation</a></h4>
+                <h4><a href="#">Become Volunteer</a></h4>
+                <h4><a href="create-campaign.html">Start Campaign</a></h4>
+                <h4><a href="#">Contact Us</a></h4>
+            </div>
+
+            <div class="footer-item4">
+                <h2>Newsletter</h2>
+                <h3>Stay updated with the latest campaigns and news from Fundiy.</h3>
+                <div class="footer-item5">
+                    <input type="text" placeholder="Enter your email" />
+                    <button>Subscribe</button>
+                </div>
+            </div>
+
+
+        </div>
+        <div class="footer-copyright">
+            <hr>
+            <p>Copyright &copy; 2025 <a href="#">Hope_Reach Platform</a>. All rights reserved.</p>
+
+        </div>
+    </footer>
+    <!-- end footer -->
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

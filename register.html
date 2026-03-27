@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register_Hope_Reach</title>
+    <!-- css file  -->
+    <link rel="stylesheet" href="css/register.css">
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+</head>
+
+<body>
+    <div class="auth-wrap">
+
+        <div class="left-side ">
+            <a href="index.html" class="auth-visual-logo">
+                <div class="auth-logo-icon"><i class="fa-solid fa-seedling"></i></div>
+                Hope_Reach
+            </a>
+            <h2>Join thousands of<br><em>dreamers & backers</em></h2>
+            <p>Create your account to launch campaigns, support projects you believe in, and be part of a global
+                community of
+                changemakers.</p>
+            <div class="auth-visual-stats">
+                <div>
+                    <div class="auth-stat-num">1,200+</div>
+                    <div class="auth-stat-label">Campaigns</div>
+                </div>
+                <div>
+                    <div class="auth-stat-num">$800K+</div>
+                    <div class="auth-stat-label">Raised</div>
+                </div>
+                <div>
+                    <div class="auth-stat-num">500+</div>
+                    <div class="auth-stat-label">Volunteers</div>
+                </div>
+            </div>
+
+        </div>
+        <div class="right-side">
+            <a href="index.html" class="auth-back">
+                <i class="fa-solid fa-arrow-left"></i> Back to Home
+            </a>
+            <h2>Hope_Reach</h2>
+            
+            <h2>Create Account</h2>
+            <h4>Join the Hope_Reach commuinty today __ it's free</h4>
+
+            <form  id="registerForm">
+                <label for="fullname"><i class="fa-solid fa-user"></i> Full Name</label>
+
+                <input type="text" name="fullname" placeholder="Enter your full name" id="fullname" required>
+
+                <label for="email"><i class="fa-solid fa-envelope"></i> Email Address</label>
+
+                <input type="email" id="email" name="email" placeholder="you@example.com">
+
+
+                <label for="password"><i class="fa-solid fa-lock"></i> Password</label>
+
+                <input type="password" id="password" placeholder="Min. 6 characters" name="password" required />
+
+
+                <label for="confirmPassword"><i class="fa-solid fa-lock"></i> Confirm Password</label>
+
+                <input type="password" id="confirmPassword" placeholder="Repeat your password" name="confirmPassword"
+                    required />
+
+
+                <button type="submit" id="submitBtn">
+                    <i class="fa-solid fa-user-plus"></i> Create Account
+                </button>
+
+                <h3 class="login-link"> Already have an account? <a href="./login.html">Login here</a>
+                </h3>
+            </form>
+        </div>
+    </div>
+
+
+    <script src="js/register.js"></script>
+</body>
+
+</html>

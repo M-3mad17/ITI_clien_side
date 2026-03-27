@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard — Hope_Reach</title>
+    <link rel="stylesheet" href="./css/adminDashboard.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+    <header>
+        <div class="header-inner">
+            <div class="header-left">
+                <a class="logo" href="index.html">
+                    <div class="logo-icon"><i class="fa-solid fa-seedling"></i></div>
+                    Fundiy
+                </a>
+                <span class="admin-badge"><i class="fa-solid fa-shield-halved"></i> Admin Panel</span>
+            </div>
+            <nav>
+                <button id="usersBtn">
+                    <i class="fa-solid fa-users"></i> Users
+                    <span id="usersCount" class="badge"></span>
+                </button>
+                <button id="campaignsBtn">
+                    <i class="fa-solid fa-rocket"></i> Campaigns
+                    <span id="pendingCount" class="badge badge-warning"></span>
+                </button>
+                <button id="pledgesBtn">
+                    <i class="fa-solid fa-hand-holding-dollar"></i> Pledges
+                </button>
+                <button id="logoutBtn" class="danger">
+                    <i class="fa-solid fa-right-from-bracket"></i> Logout
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- start  Stats Bar -->
+    <div class="stats-bar">
+        <div class="stats-inner" id="statsBar"></div>
+    </div>
+
+    <!-- start Main Content -->
+    <main id="content">
+        
+        <div class="welcome-card">
+            <div class="welcome-icon"><i class="fa-solid fa-gauge-high"></i></div>
+            <h2>Welcome, Admin!</h2>
+            <p>Select a section from the menu above to start managing the platform.</p>
+            <div class="quick-actions">
+                <button onclick="document.getElementById('usersBtn').click()">
+                    <i class="fa-solid fa-users"></i> Manage Users
+                </button>
+                <button onclick="document.getElementById('campaignsBtn').click()">
+                    <i class="fa-solid fa-rocket"></i> Review Campaigns
+                </button>
+                <button onclick="document.getElementById('pledgesBtn').click()">
+                    <i class="fa-solid fa-hand-holding-dollar"></i> View Pledges
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <script src="./js/adminDashboard.js"></script>
+</body>
+
+</html>

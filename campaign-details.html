@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campaign Details — Hope_Reach</title>
+  <link rel="stylesheet" href="./css/campaign-details.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="./index.html" class="logo">
+      <div class="logo-icon"><i class="fa-solid fa-seedling"></i></div>
+      Fundiy
+    </a>
+
+    
+    <div class="nav-right">
+      <button onclick="window.location.href='campaigns.html'" class="btn-back">
+        <i class="fa-solid fa-arrow-left"></i> Back to Campaigns
+      </button>
+      <div id="navButtons"></div>
+    </div>
+  </div>
+</nav>
+
+<!-- Guest Modal -->
+<div id="guestModal" class="modal">
+  <div class="modal-box">
+    <div class="modal-icon"><i class="fa-solid fa-lock"></i></div>
+    <h2>Login Required</h2>
+    <p>You need an account to donate to this campaign.</p>
+    <div class="modal-buttons">
+      <button onclick="window.location.href='login.html'" class="btn-modal-login">
+        <i class="fa-solid fa-right-to-bracket"></i> Login
+      </button>
+      <button onclick="window.location.href='register.html'" class="btn-modal-register">
+        <i class="fa-solid fa-user-plus"></i> Register
+      </button>
+      <button onclick="document.getElementById('guestModal').style.display='none'" class="btn-modal-cancel">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<main id="campaignContent">
+  <p class="loading-msg"><i class="fa-solid fa-spinner fa-spin"></i> Loading campaign details...</p>
+</main>
+
+<footer><strong>Hope_Reach</strong> &mdash; Copyright &copy; 2025</footer>
+
+<script src="./js/campaign-details.js"></script>
+</body>
+</html>

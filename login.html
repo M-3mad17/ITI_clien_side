@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LogIn</title>
+    <!-- css file -->
+    <link rel="stylesheet" href="css/login.css">
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+</head>
+
+<body>
+
+
+    <div class="auth-wrap">
+        <div class="left-side ">
+            <a href="index.html" class="auth-visual-logo">
+                <div class="auth-logo-icon"><i class="fa-solid fa-seedling"></i></div>
+                Hope_Reach
+            </a>
+            <h2>Welcome back to<br><em>your community</em></h2>
+            <p>Login to manage your campaigns, track your donations, and connect with thousands of dreamers and backers.
+            </p>
+            <div class="auth-visual-stats">
+                <div>
+                    <div class="auth-stat-num">1,200+</div>
+                    <div class="auth-stat-label">Campaigns</div>
+                </div>
+                <div>
+                    <div class="auth-stat-num">$800K+</div>
+                    <div class="auth-stat-label">Raised</div>
+                </div>
+                <div>
+                    <div class="auth-stat-num">500+</div>
+                    <div class="auth-stat-label">Volunteers</div>
+                </div>
+            </div>
+
+        </div>
+        <div class="right-side">
+            <a href="index.html" class="auth-back">
+                <i class="fa-solid fa-arrow-left"></i> Back to Home
+            </a>
+            <h2>Hope_Reach</h2>
+            <h2>Login</h2>
+            <h4>Enter your credentials to access your account</h4>
+
+            <form id="loginForm">
+
+                <label for="email"><i class="fa-solid fa-envelope"></i> Email Address</label>
+
+                <input type="email" id="email" name="email" placeholder="you@example.com">
+
+
+                <label for="password"><i class="fa-solid fa-lock"></i> Password</label>
+
+                <input type="password" id="password" placeholder="Min. 6 characters" name="password" required />
+
+                <button type="submit" id="submitBtn">
+                    <i class="fa-solid fa-user-plus"></i> Login
+                </button>
+                <div class="divider"><span>OR</span></div>
+
+            </form>
+            <button id="guestBtn" class="guest-btn">
+                <i class="fa-solid fa-user-secret"></i> Continue as Guest
+            </button>
+
+            <h3 class="login-link"> Don't have an account? <a href="./register.html">Create Account</a>
+            </h3>
+        </div>
+    </div>
+
+    <script src="js/login.js"></script>
+</body>
+
+</html>
